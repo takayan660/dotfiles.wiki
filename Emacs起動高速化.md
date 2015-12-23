@@ -20,7 +20,7 @@ Emacsは裏で起動しっぱなしになるので、設定を反映させると
 `$ emacsclient -nw`-->> `$ emacs`<br>
 `$ emacsclient -e "(kill-emacs)"`-->> `$ kemacs`
 
-参考サイト
-[emacsclientを使ってEmacsの起動を速くする](http://keisanbutsuriya.hateblo.jp/entry/2015/02/13/133858)
-[rc.localの実行権限とsuによるユーザー切り替えで詰まった](http://blue.hatenadiary.jp/entry/2014/05/29/205147)
-[rc.localでのRubyスクリプトの自動実行](http://www.mugbot.com/2013/10/11/rc-local%E3%81%A7%E3%81%AErubyg%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E8%87%AA%E5%8B%95%E5%AE%9F%E8%A1%8C/)
+参考サイト<br>
+[emacsclientを使ってEmacsの起動を速くする](http://keisanbutsuriya.hateblo.jp/entry/2015/02/13/133858)<br>
+[rc.localの実行権限とsuによるユーザー切り替えで詰まった](http://blue.hatenadiary.jp/entry/2014/05/29/205147)<br>
+[rc.localでのRubyスクリプトの自動実行](http://www.mugbot.com/2013/10/11/rc-local%E3%81%A7%E3%81%AErubyg%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E8%87%AA%E5%8B%95%E5%AE%9F%E8%A1%8C/)<br>
