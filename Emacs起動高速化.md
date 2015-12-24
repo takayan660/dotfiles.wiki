@@ -11,7 +11,6 @@ Emacsは裏で起動しっぱなしになるので、設定を反映させると
 `su -l ユーザ名 -c 'emacs --daemon'`<br>
 `exit 0`<br>
 だか、これだけだと起動するときに読み込まれないので、以下のコマンドを打つ<br>
-`$ sh /etc/rc.local`<br>
 `$ sudo chmod +x  /etc/rc.local`<br>
 これで起動時に読み込まれるようになる
 
