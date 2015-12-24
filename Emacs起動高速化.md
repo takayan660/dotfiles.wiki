@@ -8,7 +8,7 @@ Emacsは裏で起動しっぱなしになるので、設定を反映させると
 
 上記のやり方だとPCを起動した時、いちいち打たなければならないので、PC起動時に一緒に起動できるようにする<br>
 それを可能にするには、`/etc/rc.local`に以下を記入する<br>
-`su -l ユーザ名 -c 'emacs --daemon'`<br>
+`su -l ユーザ名 -c '\emacs --daemon'`<br>
 `exit 0`<br>
 だか、これだけだと起動するときに読み込まれないので、以下のコマンドを打つ<br>
 `$ sudo chmod +x  /etc/rc.local`<br>
