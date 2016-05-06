@@ -91,7 +91,8 @@ $ apt-get install openrtm-aist-python openrtm-aist-python-example
 解答しファイルを開く<br>
 以下を実行<br>
 `$ ./vncinstall`<br>
-ショートカットキーに登録すると楽<br>
+<br>
+ショートカットキーに登録すると起動が楽<br>
 `/usr/bin/vncviewer`<br>
 ついでにChrome<br>
 `/opt/google/chrome/google-chrome`<br>
