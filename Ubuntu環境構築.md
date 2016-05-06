@@ -90,8 +90,8 @@ $ apt-get install openrtm-aist-python openrtm-aist-python-example
 * [VNC® Viewer](https://www.realvnc.com/download/vnc/latest/)のVNC for LinuxをDL<br>
 解答しファイルを開く<br>
 以下を実行<br>
-`$ ./vncinstall`
-ショートカットキーに登録すると楽
-`/usr/bin/vncviewer`
-ついでにChrome
-`/opt/google/chrome/google-chrome`
+`$ ./vncinstall`<br>
+ショートカットキーに登録すると楽<br>
+`/usr/bin/vncviewer`<br>
+ついでにChrome<br>
+`/opt/google/chrome/google-chrome`<br>
