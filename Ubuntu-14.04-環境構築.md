@@ -19,7 +19,20 @@ swapは作らなくても作ってもどちらでもかなわない（いまつ�
 再起動したあとは`$ sudo apt-get update`と`$ sudo apt-get upgrade`を入力<br>
 
 ## 2. 環境構築
-### (1) パッケージ
+### (1) ホームデレクトリを英語表記に
+* 以下を実行<br>
+ ```
+LANG=C xdg-user-dirs-gtk-update
+ ```<br>
+Don't ask me this againにチェックを入れ、Update Namesをクリック<br>
+直接編集する場合は、以下を編集<br>
+`~/.config/user-dirs.dirs`<br>
+<br>
+参考：<br>
+[Ubuntuでホームディレクトリの中身を英語にする](http://qiita.com/taiko19xx/items/d1a001bfc25245b91354#%E6%B3%A8%E6%84%8F)<br>
+[UbuntuでLinuxライフ 小技など](http://starfaller.net/Linux/tech/dirname/)
+
+### (2) パッケージ
 * 次の順でパッケージをインストール<br>
  ```
  $ sudo add-apt-repository ppa:hrg/daily
@@ -36,8 +49,18 @@ swapは作らなくても作ってもどちらでもかなわない（いまつ�
 [hrpsys-base Install](http://fkanehiro.github.io/hrpsys-tutorials/html/gazebo/install.html)<br>
 [Ubuntu14.04、OpenGL& GLUTのインストール](https://github.com/tAkayan660/Robo-Kick_Simulator/wiki/Ubuntu14.04%E3%80%81OpenGL&-GLUT%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
 
+### (3) キー設定
+* CapsLockキーを追加のCtrlキーとして使う場合<br>
+`$ dconf write /org/gnome/desktop/input-sources/xkb-options "['ctrl:nocaps']"`
+* CapsLockキーとCtrlキーを入れ替える場合<br>
+`$ dconf write /org/gnome/desktop/input-sources/xkb-options "['ctrl:swapcaps']"`
+* CapsLockキーの動作をデフォルトに戻す場合<br>
+`$ dconf reset /org/gnome/desktop/input-sources/xkb-options`<br>
+<br>
+参考：<br>
+[UbuntuTips/Desktop/HowToSetCapsLockAsCtrl](https://wiki.ubuntulinux.jp/UbuntuTips/Desktop/HowToSetCapsLockAsCtrl)
 
-### (2) Ice3.5のInstall<br>
+### (4) Ice3.5のInstall<br>
 * ソースの獲得<br>
 [Ice 3.5](https://zeroc.com/distributions/ice/3.5/)<br>
 から取ってくるか<br>
@@ -70,7 +93,7 @@ $ sudo make install
 
 * 再起動する
 
-### (3) Choreonoidのライブラリ関係
+### (5) Choreonoidのライブラリ関係
 * [Github choreonoid](https://github.com/s-nakaoka/choreonoid)<br>
 これを`$ git clone`し、この中の`/misc/script/install-requisites-ubuntu-14.04.sh`を実行すると入る。
 
@@ -94,7 +117,7 @@ $ apt-get install openrtm-aist-python openrtm-aist-python-example
 参考：<br>
 [Ubuntu/Debianへのインストール](http://www.openrtm.org/openrtm/ja/node/1182)
 
-### (4) VNC® Viewer
+### (6) VNC® Viewer
 * [VNC® Viewer](https://www.realvnc.com/download/vnc/latest/)のVNC for LinuxをDL<br>
 解答しファイルを開く<br>
 以下を実行<br>
@@ -105,7 +128,7 @@ $ apt-get install openrtm-aist-python openrtm-aist-python-example
 ついでにChrome<br>
 `/opt/google/chrome/google-chrome`<br>
 
-### (5) マウスパッドの無効化
+### (7) マウスパッドの無効化
 * Touchpad-Indicator install<br>
  ````
  $ sudo add-apt-repository ppa:atareao/atareao
