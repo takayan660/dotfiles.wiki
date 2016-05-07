@@ -78,7 +78,7 @@ $ make
 $ sudo make install
  ```
 
-### /opt/Ice-3.5.1にインストールされるので、設定が必要
+#### /opt/Ice-3.5.1にインストールされるので、設定が必要
 * /etc/environmentに下記の行を追記
 
     ICE_HOME=/opt/Ice-3.5.1
@@ -141,3 +141,69 @@ installできたあと、起動し自動的に起動するやマウスパッド�
 <br>
 参考:<br>
 [Touchpad-Indicator Ubuntu 14.10起動時に自動的にタッチパッドを無効にする](http://ubuntuapps.info/blog-entry-697.html)
+
+### (8) 消費電力化
+* ppaを追加して、install<br>
+ ```
+sudo add-apt-repository ppa:linrunner/tlp
+
+sudo apt-get update
+
+sudo apt-get install tlp tlp-rdw smartmontools ethtool
+ ```
+* 使用しているPCがThinkPadの場合はこれを追加<br>
+`sudo apt-get install tp-smapi-dkms acpi-call-tools tlp tlp-rdw smartmontools ethtool`
+* Ubuntuのデフォルトセッティングを削除<br>
+`sudo update-rc.d -f ondemand remove`
+####  設定<br>
+* Processor and Frequency Scaling<br>
+ ```
+CPU_SCALING_GOVERNOR_ON_AC=ondemand
+CPU_SCALING_GOVERNOR_ON_BAT=powersave
+ ```
+以下、その他に設定できるパラメータの説明です。
+>ondemand : Dynamically switch between CPU(s) available if at 95% cpu load<br>
+>performance : Run the cpu at max frequency<br>
+>conservative : Dynamically switch between CPU(s) available if at 75% load<br>
+>powersave : Run the cpu at the minimum frequency<br>
+
+* Turbo Boost<br>
+ ```
+CPU_BOOST_ON_AC=1
+CPU_BOOST_ON_BAT=0
+ ```
+この設定は、0で無効。1で有効です。
+
+* System Start and Shutdown<br>
+システムの起動時に前回のシャットダウンからの無線デバイスの状態（bluetooth, wifi, wwan）を復元します。<br>
+`RESTORE_DEVICE_STATE_ON_STARTUP=0`<br>
+起動時にONにしない設定もあります。<br>
+`DEVICES_TO_DISABLE_ON_STARTUP=”bluetooth wifi wwan”`<br>
+ONにしたいものは削除してください。区切りはスペースです。
+
+ 参考：<br>
+ [Ubuntuで省電力設定「TLP」編](http://zaka-think.com/linux/ubuntu/ubuntu%E3%81%A7%E7%9C%81%E9%9B%BB%E5%8A%9B%E8%A8%AD%E5%AE%9A%E3%80%8Ctlp%E3%80%8D%E7%B7%A8/)
+
+### (9) 液晶の照度調整の有効化
+（現在は不使用）<br>
+* 設定の変更
+ ```
+sudo vi /etc/default/grub
+ ```
+ ```
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
+
+GRUB_CMDLINE_LINUX=""
+ ```
+これを以下に変更<br>
+ ```
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash acpi_backlight=vendor" 
+
+GRUB_CMDLINE_LINUX="acpi_osi=Linux"
+ ```
+ `sudo update-grub`<br>
+再起動する<br>
+<br>
+参考：<br>
+[【Ubuntu】ラップトップ機でモニタの輝度を調整できない際に試してみること（主にAcer Aspireシリーズ）
+](https://manjxun.wordpress.com/2013/05/08/%E3%80%90ubuntu%E3%80%91%E3%83%A9%E3%83%83%E3%83%97%E3%83%88%E3%83%83%E3%83%97%E6%A9%9F%E3%81%A7%E3%83%A2%E3%83%8B%E3%82%BF%E3%81%AE%E8%BC%9D%E5%BA%A6%E3%82%92%E8%AA%BF%E6%95%B4%E3%81%A7%E3%81%8D/)
