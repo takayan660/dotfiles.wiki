@@ -114,4 +114,7 @@ $ apt-get install openrtm-aist-python openrtm-aist-python-example
 
  $ sudo apt-get install touchpad-indicator
  ````
-installできたあと、起動し自動的に起動するやマウスパッドの無効化のチェックボックスをチェック
+installできたあと、起動し自動的に起動するやマウスパッドの無効化のチェックボックスをチェック<br>
+<br>
+参考:<br>
+[Touchpad-Indicator Ubuntu 14.10起動時に自動的にタッチパッドを無効にする](http://ubuntuapps.info/blog-entry-697.html)
