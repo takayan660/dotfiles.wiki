@@ -50,7 +50,7 @@ Don't ask me this againにチェックを入れ、Update Namesをクリック<br
 [Ubuntu14.04、OpenGL& GLUTのインストール](https://github.com/tAkayan660/Robo-Kick_Simulator/wiki/Ubuntu14.04%E3%80%81OpenGL&-GLUT%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
 
 ### (3) キー設定
-* CapsLockキーを追加のCtrlキーとして使う場合<br>
+* CapsLockキーを追加のCtrlキーとして使う場合←現在これを使用中<br>
 `$ dconf write /org/gnome/desktop/input-sources/xkb-options "['ctrl:nocaps']"`
 * CapsLockキーとCtrlキーを入れ替える場合<br>
 `$ dconf write /org/gnome/desktop/input-sources/xkb-options "['ctrl:swapcaps']"`
