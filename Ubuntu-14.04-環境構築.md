@@ -104,3 +104,14 @@ $ apt-get install openrtm-aist-python openrtm-aist-python-example
 `/usr/bin/vncviewer`<br>
 ついでにChrome<br>
 `/opt/google/chrome/google-chrome`<br>
+
+### (5) マウスパッドの無効化
+* Touchpad-Indicator install<br>
+ ````
+ $ sudo add-apt-repository ppa:atareao/atareao
+
+ $ sudo apt-get update
+
+ $ sudo apt-get install touchpad-indicator
+ ````
+installできたあと、起動し自動的に起動するやマウスパッドの無効化のチェックボックスをチェック
