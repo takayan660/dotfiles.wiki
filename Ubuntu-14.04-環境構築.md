@@ -19,11 +19,13 @@ swapは作らなくても作ってもどちらでもかなわない（いまつ�
 再起動したあとは`$ sudo apt-get update`と`$ sudo apt-get upgrade`を入力<br>
 
 ## 2. 環境構築
-### (1) 次の順でパッケージをインストール<br>
-```
-$ sudo add-apt-repository ppa:hrg/daily
-$ sudo apt-get update
-```
+### (1) パッケージ
+* 次の順でパッケージをインストール<br>
+ ```
+ $ sudo add-apt-repository ppa:hrg/daily
+
+ $ sudo apt-get update
+ ```
 パッケージ類<br>
 <pre><code>build-essential cmake-gui  cmake-curses-gui subversion swig zeroc-ice35 libboost-all-dev libv4l-dev  openssh-server vim screen libeigen3-dev libqt4-dev python2.7-dev libopencv-dev python-espeak python-pygame libsdl1.2-dev ruby samba git libusb-dev libeigen3-dev libmcpp-dev libghc-bzlib-dev libdb++-dev libssl-dev freeglut3-dev libglew1.5-dev choreonoid libcnoid-dev hrpsys-base</pre></code>
 不要？<br>
@@ -32,21 +34,26 @@ $ sudo apt-get update
 参考：<br>
 [Choreonoid Install](http://fkanehiro.github.io/choreonoid-editor-doc/html-ja/install.html)<br>
 [hrpsys-base Install](http://fkanehiro.github.io/hrpsys-tutorials/html/gazebo/install.html)<br>
-[Ubuntu14.04、OpenGL& GLUTのインストール](https://github.com/tAkayan660/Robo-Kick_Simulator/wiki/Ubuntu14.04%E3%80%81OpenGL&-GLUT%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)<br>
-<br>
+[Ubuntu14.04、OpenGL& GLUTのインストール](https://github.com/tAkayan660/Robo-Kick_Simulator/wiki/Ubuntu14.04%E3%80%81OpenGL&-GLUT%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
+
+
 ### (2) Ice3.5のInstall<br>
-ソースの獲得<br>
+* ソースの獲得<br>
 [Ice 3.5](https://zeroc.com/distributions/ice/3.5/)<br>
-### ビルドする
-```
+から取ってくるか<br>
+ ```
+ $ git clone -b 3.5 https://github.com/zeroc-ice/ice.git
+ ```
+*  ビルドする
+ ```
 $ cd ice/cpp
 $ make
-```
+ ```
 
-### インストールする
-```
+* インストールする
+ ```
 $ sudo make install
-```
+ ```
 
 ### /opt/Ice-3.5.1にインストールされるので、設定が必要
 * /etc/environmentに下記の行を追記
