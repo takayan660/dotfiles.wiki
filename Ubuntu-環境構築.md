@@ -22,7 +22,7 @@ swapは作らなくても作ってもどちらでもかなわない（いまつ�
 ### (1) ホームデレクトリを英語表記に
 * 以下を実行<br>
  ```
-LANG=C xdg-user-dirs-gtk-update
+$ LANG=C xdg-user-dirs-gtk-update
  ```<br>
 Don't ask me this againにチェックを入れ、Update Namesをクリック<br>
 直接編集する場合は、以下を編集<br>
