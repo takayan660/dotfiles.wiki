@@ -71,18 +71,18 @@ $ sudo make install
 （これで合っているかわからない←理由は[Github choreonoid](https://github.com/s-nakaoka/choreonoid)をcmakeするときにOpenRTM関係でエラーが出る）<br>
 apt-getを使う方法<br>
 `/etc/apt/sources.lis`を編集
-```
+ ```
  deb http://openrtm.org/pub/Linux/ubuntu/ (code name) main
  または
  deb http://openrtm.org/pub/Linux/debian/ (code name) main
-```
+ ```
 を入力（`code name = trusty ← Ubuntu 14.04の場合`）
-```
+ ```
 $ apt-get update
 $ apt-get install python
 $ apt-get install python-omniorb-omg omniidl-python
 $ apt-get install openrtm-aist-python openrtm-aist-python-example
-```
+ ```
 参考：<br>
 [Ubuntu/Debianへのインストール](http://www.openrtm.org/openrtm/ja/node/1182)
 
