@@ -1,1 +1,3 @@
-Welcome to the dotfiles wiki!
+# 目次<br>
+* [[Ubuntu 環境構築]]
+* [[Emacs起動高速化]]
