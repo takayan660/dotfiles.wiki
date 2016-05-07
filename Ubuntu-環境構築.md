@@ -29,7 +29,7 @@ Don't ask me this againにチェックを入れ、Update Namesをクリック<br
 `~/.config/user-dirs.dirs`<br>
 <br>
 参考：<br>
-[Ubuntuでホームディレクトリの中身を英語にする](http://qiita.com/taiko19xx/items/d1a001bfc25245b91354#%E6%B3%A8%E6%84%8F)<br>
+[Ubuntuでホームディレクトリの中身を英語にする](http://qiita.com/taiko19xx/items/d1a001bfc25245b91354)<br>
 [UbuntuでLinuxライフ 小技など](http://starfaller.net/Linux/tech/dirname/)
 
 ### (2) パッケージ
