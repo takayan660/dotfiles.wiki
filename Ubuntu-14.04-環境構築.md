@@ -109,10 +109,10 @@ apt-getを使う方法<br>
  ```
 を入力（`code name = trusty ← Ubuntu 14.04の場合`）
  ```
-$ apt-get update
-$ apt-get install python
-$ apt-get install python-omniorb-omg omniidl-python
-$ apt-get install openrtm-aist-python openrtm-aist-python-example
+$ sudo apt-get update
+$ sudo apt-get install python
+$ sudo apt-get install python-omniorb-omg omniidl-python
+$ sudo apt-get install openrtm-aist-python openrtm-aist-python-example
  ```
 参考：<br>
 [Ubuntu/Debianへのインストール](http://www.openrtm.org/openrtm/ja/node/1182)
@@ -145,16 +145,16 @@ installできたあと、起動し自動的に起動するやマウスパッド�
 ### (8) 消費電力化
 * ppaを追加して、install<br>
  ```
-sudo add-apt-repository ppa:linrunner/tlp
+$ sudo add-apt-repository ppa:linrunner/tlp
 
-sudo apt-get update
+$ sudo apt-get update
 
-sudo apt-get install tlp tlp-rdw smartmontools ethtool
+$ sudo apt-get install tlp tlp-rdw smartmontools ethtool
  ```
 * 使用しているPCがThinkPadの場合はこれを追加<br>
-`sudo apt-get install tp-smapi-dkms acpi-call-tools tlp tlp-rdw smartmontools ethtool`
+`$ sudo apt-get install tp-smapi-dkms acpi-call-tools tlp tlp-rdw smartmontools ethtool`
 * Ubuntuのデフォルトセッティングを削除<br>
-`sudo update-rc.d -f ondemand remove`
+`$ sudo update-rc.d -f ondemand remove`
 ####  設定<br>
 * Processor and Frequency Scaling<br>
  ```
@@ -188,7 +188,7 @@ ONにしたいものは削除してください。区切りはスペースです
 （現在は不使用）<br>
 * 設定の変更
  ```
-sudo vi /etc/default/grub
+$ sudo vi /etc/default/grub
  ```
  ```
 GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
@@ -201,7 +201,7 @@ GRUB_CMDLINE_LINUX_DEFAULT="quiet splash acpi_backlight=vendor"
 
 GRUB_CMDLINE_LINUX="acpi_osi=Linux"
  ```
- `sudo update-grub`<br>
+ `$ sudo update-grub`<br>
 再起動する<br>
 <br>
 参考：<br>
