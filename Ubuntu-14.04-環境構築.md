@@ -76,7 +76,7 @@ $ sudo make install
 
 * OpenRTM Install<br>
 （これで合っているかわからない←理由は[Github choreonoid](https://github.com/s-nakaoka/choreonoid)をcmakeするときにOpenRTM関係でエラーが出る）<br>
-
+<br>
 apt-getを使う方法<br>
 `/etc/apt/sources.lis`を編集
  ```
