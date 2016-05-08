@@ -93,7 +93,7 @@ $ sudo make install
 
 * 再起動する
 
-### (5) Choreonoidのライブラリ関係
+### (5) Choreonoidのライブラリ関連
 * [Github choreonoid](https://github.com/s-nakaoka/choreonoid)<br>
 これを`$ git clone`し、この中の`/misc/script/install-requisites-ubuntu-14.04.sh`を実行すると入る。
 
