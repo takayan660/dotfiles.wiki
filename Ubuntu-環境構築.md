@@ -155,7 +155,8 @@ $ sudo apt-get install tlp tlp-rdw smartmontools ethtool
 `$ sudo apt-get install tp-smapi-dkms acpi-call-tools tlp tlp-rdw smartmontools ethtool`
 * Ubuntuのデフォルトセッティングを削除<br>
 `$ sudo update-rc.d -f ondemand remove`
-####  設定<br>
+
+#### 設定<br>
 * Processor and Frequency Scaling<br>
  ```
 CPU_SCALING_GOVERNOR_ON_AC=ondemand
