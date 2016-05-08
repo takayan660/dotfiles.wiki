@@ -4,7 +4,7 @@
 3GBぐらいのUSBメモリーを用意する。<br>
 UbuntuのISOをDLする<br>
 [Ubuntu Desktop 日本語 Remixのダウンロード](https://www.ubuntulinux.jp/download/ja-remix)<br>
-このインストーラーでUSBに書き込む（SanDiskのUSBメモリはシステムドライブと間違われるためこれを使用）<br>
+以下のインストーラーでUSBに書き込む（SanDiskのUSBメモリはシステムドライブと間違われるためこれを使用）<br>
 [Universal USB Installer](http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/)<br>
 これでインストールディスクの完成<br>
 <br>
