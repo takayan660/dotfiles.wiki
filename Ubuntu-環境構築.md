@@ -142,7 +142,7 @@ installできたあと、起動し自動的に起動するやマウスパッド�
 参考:<br>
 [Touchpad-Indicator Ubuntu 14.10起動時に自動的にタッチパッドを無効にする](http://ubuntuapps.info/blog-entry-697.html)
 
-### (8) 消費電力化
+### (8) 低消費電力化
 * ppaを追加して、install<br>
  ```
 $ sudo add-apt-repository ppa:linrunner/tlp
