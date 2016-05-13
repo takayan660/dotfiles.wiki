@@ -40,7 +40,7 @@ Don't ask me this againにチェックを入れ、Update Namesをクリック<br
  $ sudo apt-get update
  ```
 パッケージ類<br>
-<pre><code>build-essential cmake-gui  cmake-curses-gui subversion swig zeroc-ice35 libboost-all-dev libv4l-dev  openssh-server vim screen libeigen3-dev libqt4-dev python2.7-dev libopencv-dev python-espeak python-pygame libsdl1.2-dev ruby samba git libusb-dev libeigen3-dev libmcpp-dev libghc-bzlib-dev libdb++-dev libssl-dev freeglut3-dev libglew1.5-dev choreonoid libcnoid-dev hrpsys-base</pre></code>
+<pre><code>build-essential cmake-gui  cmake-curses-gui subversion swig zeroc-ice35 libboost-all-dev libv4l-dev  openssh-server vim screen libeigen3-dev libqt4-dev python2.7-dev libopencv-dev python-espeak python-pygame libsdl1.2-dev ruby samba git libusb-dev libeigen3-dev libmcpp-dev libghc-bzlib-dev libdb++-dev libssl-dev freeglut3-dev libglew1.5-dev choreonoid libcnoid-dev hrpsys-base python-psutil</pre></code>
 不要？<br>
 `choreonoid-editor libsdl1.2-dev gufw`<br>
 <br>
