@@ -118,10 +118,10 @@ $ sudo apt-get install openrtm-aist-python openrtm-aist-python-example
 [Ubuntu/Debianへのインストール](http://www.openrtm.org/openrtm/ja/node/1182)
 
 ### (6) VNC® Viewer
-* [VNC® Viewer](https://www.realvnc.com/download/vnc/latest/)のVNC for LinuxをDL<br>
+* [VNC® Viewer](https://www.realvnc.com/download/vnc/latest/)のVNC for Linux GenericをDL<br>
 解答しファイルを開く<br>
 以下を実行<br>
-`$ ./vncinstall`<br>
+`$ sudo ./vncinstall`<br>
 <br>
 ショートカットキーに登録すると起動が楽<br>
 `/usr/bin/vncviewer`<br>
