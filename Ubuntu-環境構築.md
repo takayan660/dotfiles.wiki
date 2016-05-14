@@ -127,6 +127,8 @@ $ sudo apt-get install openrtm-aist-python openrtm-aist-python-example
 `/usr/bin/vncviewer`<br>
 ついでにChrome<br>
 `/opt/google/chrome/google-chrome`<br>
+ファイルマネージャ<br>
+`nautilus`
 
 ### (7) マウスパッドの無効化
 * Touchpad-Indicator install<br>
