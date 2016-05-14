@@ -128,7 +128,7 @@ $ sudo apt-get install openrtm-aist-python openrtm-aist-python-example
 ついでにChrome<br>
 `/opt/google/chrome/google-chrome`<br>
 ファイルマネージャ<br>
-`nautilus`
+`nautilus -w`
 
 ### (7) マウスパッドの無効化
 * Touchpad-Indicator install<br>
