@@ -40,7 +40,7 @@ Don't ask me this againにチェックを入れ、Update Namesをクリック<br
  $ sudo apt-get update
  ```
 パッケージ類<br>
-<pre><code>build-essential cmake-gui  cmake-curses-gui subversion swig zeroc-ice35 libboost-all-dev libv4l-dev  openssh-server vim screen libeigen3-dev libqt4-dev python2.7-dev libopencv-dev python-espeak python-pygame libsdl1.2-dev ruby samba git libusb-dev libeigen3-dev libmcpp-dev libghc-bzlib-dev libdb++-dev libssl-dev freeglut3-dev libglew1.5-dev choreonoid libcnoid-dev hrpsys-base python-psutil apt-file aptitude python-dev python-matplotlib</pre></code>
+<pre><code>build-essential cmake-gui  cmake-curses-gui subversion swig zeroc-ice35 libboost-all-dev libv4l-dev  openssh-server vim screen libeigen3-dev libqt4-dev python2.7-dev libopencv-dev python-espeak python-pygame libsdl1.2-dev ruby samba git libusb-dev libeigen3-dev libmcpp-dev libghc-bzlib-dev libdb++-dev libssl-dev freeglut3-dev libglew1.5-dev choreonoid libcnoid-dev hrpsys-base python-psutil apt-file aptitude python-dev python-matplotlib xbacklight</pre></code>
 不要？<br>
 `choreonoid-editor libsdl1.2-dev gufw`<br>
 <br>
@@ -210,3 +210,4 @@ GRUB_CMDLINE_LINUX="acpi_osi=Linux"
 参考：<br>
 [【Ubuntu】ラップトップ機でモニタの輝度を調整できない際に試してみること（主にAcer Aspireシリーズ）
 ](https://manjxun.wordpress.com/2013/05/08/%E3%80%90ubuntu%E3%80%91%E3%83%A9%E3%83%83%E3%83%97%E3%83%88%E3%83%83%E3%83%97%E6%A9%9F%E3%81%A7%E3%83%A2%E3%83%8B%E3%82%BF%E3%81%AE%E8%BC%9D%E5%BA%A6%E3%82%92%E8%AA%BF%E6%95%B4%E3%81%A7%E3%81%8D/)
+[Ubuntu 14.04 で LCD の明るさをコマンドラインから変えたい](http://qiita.com/xr0038/items/7a22a63f121ce2c205c7)
