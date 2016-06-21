@@ -1,0 +1,1 @@
+[gtags.vimでエラーが出る](http://qiita.com/kktk-KO/items/61d2b48d928f1fc77b0f)
