@@ -115,7 +115,18 @@ $ sudo apt-get install python-omniorb-omg omniidl-python
 $ sudo apt-get install openrtm-aist-python openrtm-aist-python-example
  ```
 参考：<br>
-[Ubuntu/Debianへのインストール](http://www.openrtm.org/openrtm/ja/node/1182)
+[Ubuntu/Debianへのインストール](http://www.openrtm.org/openrtm/ja/node/1182)<br>
+<br>
+name server<br>
+確認<br>
+`$ ps ax | grep omni`<br>
+以下のようになっていれば起動している
+ ```
+ 1284 ?        Sl     0:00 /usr/bin/omniNames -start 2809 -logdir /
+ 2513 pts/10   S+     0:00 grep --color=auto omni
+ ```
+起動<br>
+`rtm-naming`
 
 ### (6) VNC® Viewer
 * [VNC® Viewer](https://www.realvnc.com/download/vnc/latest/)のVNC for Linux GenericをDL<br>
