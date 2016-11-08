@@ -44,7 +44,7 @@ Don't ask me this againにチェックを入れ、Update Namesをクリック<br
 不要？<br>
 `choreonoid-editor libsdl1.2-dev gufw`<br>
 <br>
-* eigen3の環境設定
+* eigen3の環境設定<br>
 /etc/environmentに下記の行を追記<br>
 `EIGEN3_INCLUDE_DIR="/usr/include/eigen3"`<br>
 <br>
