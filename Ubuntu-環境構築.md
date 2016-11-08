@@ -44,6 +44,10 @@ Don't ask me this againにチェックを入れ、Update Namesをクリック<br
 不要？<br>
 `choreonoid-editor libsdl1.2-dev gufw`<br>
 <br>
+* eigen3の環境設定
+/etc/environmentに下記の行を追記<br>
+`EIGEN3_INCLUDE_DIR="/usr/include/eigen3"`<br>
+<br>
 参考：<br>
 [Choreonoid Install](http://fkanehiro.github.io/choreonoid-editor-doc/html-ja/install.html)<br>
 [hrpsys-base Install](http://fkanehiro.github.io/hrpsys-tutorials/html/gazebo/install.html)<br>
