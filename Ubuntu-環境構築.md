@@ -217,10 +217,10 @@ GRUB_CMDLINE_LINUX="acpi_osi=Linux"
  ```
  `$ sudo update-grub`<br>
 再起動する<br>
-
-照度方法
+<br>
+照度方法<br>
 `xbacklight -set 30`
-
+<br>
 <br>
 参考：<br>
 [【Ubuntu】ラップトップ機でモニタの輝度を調整できない際に試してみること（主にAcer Aspireシリーズ）
