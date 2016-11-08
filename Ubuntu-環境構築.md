@@ -132,7 +132,7 @@ name server<br>
  ```
  $ cd /usr/share/openrtm-1.1
  $ sudo wget http://openrtm.org/pub/openrtp/packages/1.1.2.v20160526/eclipse442-openrtp112v20160526-ja-linux-gtk-x86_64.tar.gz
- $ sudo tar xvzf eclipse381-openrtp110rc5v20150317-ja-linux-gtk.tar.gz
+ $ sudo tar xvzf eclipse442-openrtp112v20160526-ja-linux-gtk-x86_64.tar.gz
  $ cd /usr/bin
  $ sudo ln -s /usr/share/openrtm-1.1/eclipse/openrtp .
  $ cd 
