@@ -247,5 +247,31 @@ GRUB_CMDLINE_LINUX="acpi_osi=Linux"
 ](https://manjxun.wordpress.com/2013/05/08/%E3%80%90ubuntu%E3%80%91%E3%83%A9%E3%83%83%E3%83%97%E3%83%88%E3%83%83%E3%83%97%E6%A9%9F%E3%81%A7%E3%83%A2%E3%83%8B%E3%82%BF%E3%81%AE%E8%BC%9D%E5%BA%A6%E3%82%92%E8%AA%BF%E6%95%B4%E3%81%A7%E3%81%8D/)<br>
 [Ubuntu 14.04 で LCD の明るさをコマンドラインから変えたい](http://qiita.com/xr0038/items/7a22a63f121ce2c205c7)
 
+### (10) スワップファイルの追加
+* スワップ状態の確認<br>
+`$ sudo cat /proc/swaps`
+<br>
+* スワップファイル作成<br>
+ ```
+$ sudo mkdir /var/swap/
+$ sudo dd if=/dev/zero of=/var/swap/swap0 bs=2M count=4096
+$ sudo chmod 600 /var/swap/swap0
+ ```
+この設定だと、2Mのブロックサイズを4096個作る（8GB分）<br>
+
+* スワップファイルをスワップに割り当て
+ ```
+sudo mkswap /var/swap/swap0
+sudo swapon /var/swap/swap0
+ ```
+
+* 起動時にスワップファイルとして設定されるようにする<br>
+`$ sudo vi /etc/fstab`<br>
+最終行に以下を追加<br>
+`/var/swap/swap0 swap swap defaults 0 0`<br>
+<br>
+参考：<br>
+[Ubuntu でスワップファイルを追加する方法 - Killed とか (x _ x)ひえー](http://qiita.com/scleen_x_x/items/f3fc492bcbf0f6c2896c)
+
 ### トラブルシューティング
 [Ubuntuで手動で削除してしまった設定ファイルが再インストールで生成されない件](http://qiita.com/wnoguchi/items/3257fb3130757ac4b26d)
