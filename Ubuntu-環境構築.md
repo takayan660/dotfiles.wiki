@@ -16,7 +16,7 @@ Updateはしますか？やInstallしますか？のところ（2つ）にチェ
 予め開けておいたパーテンションを選択し＋ボタンを押し、入力するところに/を入力<br>
 swapは作らなくても作ってもどちらでもかなわない（いまつくらなくても、後々作れる)<br>
 そのまま選択していくと、installは終わり<br>
-再起動したあとは`$ sudo apt-get update`と`$ sudo apt-get upgrade`を入力<br>
+再起動したあとは`$ sudo apt-get update`と`$ sudo apt-get dist-upgrade`を入力<br>
 
 ## 2. 環境構築
 ### (1) ホームデレクトリを英語表記に
