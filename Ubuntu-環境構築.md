@@ -7,7 +7,7 @@ UbuntuのISOをDLする<br>
 以下のインストーラーでUSBに書き込む（SanDiskのUSBメモリはシステムドライブと間違われるためこれを使用）<br>
 [Universal USB Installer](http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/)<br>
 これでインストールディスクの完成<br>
-<br>
+
 * 次にUSBメモリをインストールするPCにさし、そのUSBメモリをBIOSなどで設定しそこから起動できるようにする。<br>
 選択画面が出てくるのでInstall Ubuntuを選択<br>
 日本語選択<br>
@@ -20,10 +20,10 @@ swapは作らなくても作ってもどちらでもかなわない（いまつ�
 
 ## 2. 環境構築
 ### (1) ホームデレクトリを英語表記に
-* 以下を実行<br>
+* 以下を実行
  ```
 $ LANG=C xdg-user-dirs-gtk-update
- ```<br>
+ ```
 Don't ask me this againにチェックを入れ、Update Namesをクリック<br>
 直接編集する場合は、以下を編集<br>
 `~/.config/user-dirs.dirs`<br>
@@ -48,7 +48,8 @@ Don't ask me this againにチェックを入れ、Update Namesをクリック<br
 /etc/environmentに下記の行を追記<br>
 `EIGEN3_INCLUDE_DIR="/usr/include/eigen3"`<br>
 <br>
-参考：<br>
+参考：
+
 [Choreonoid Install](http://fkanehiro.github.io/choreonoid-editor-doc/html-ja/install.html)<br>
 [hrpsys-base Install](http://fkanehiro.github.io/hrpsys-tutorials/html/gazebo/install.html)<br>
 [Ubuntu14.04、OpenGL& GLUTのインストール](https://github.com/tAkayan660/Robo-Kick_Simulator/wiki/Ubuntu14.04%E3%80%81OpenGL&-GLUT%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
@@ -61,7 +62,8 @@ Don't ask me this againにチェックを入れ、Update Namesをクリック<br
 * CapsLockキーの動作をデフォルトに戻す場合<br>
 `$ dconf reset /org/gnome/desktop/input-sources/xkb-options`<br>
 <br>
-参考：<br>
+参考：
+
 [UbuntuTips/Desktop/HowToSetCapsLockAsCtrl](https://wiki.ubuntulinux.jp/UbuntuTips/Desktop/HowToSetCapsLockAsCtrl)
 
 ### (4) Ice3.5のInstall<br>
@@ -103,7 +105,7 @@ $ sudo make install
 
 * OpenRTM Install<br>
 （これで合っているかわからない←理由は[Github choreonoid](https://github.com/s-nakaoka/choreonoid)をcmakeするときにOpenRTM関係でエラーが出る）<br>
-<br>
+
 apt-getを使う方法<br>
 `/etc/apt/sources.lis`を編集
  ```
@@ -181,16 +183,18 @@ $ sudo apt-get update
 
 $ sudo apt-get install tlp tlp-rdw smartmontools ethtool
  ```
-* 使用しているPCがThinkPadの場合はこれを追加<br>
+* 使用しているPCがThinkPadの場合はこれを追加
+
 `$ sudo apt-get install tp-smapi-dkms acpi-call-tools tlp tlp-rdw smartmontools ethtool`
-* Ubuntuのデフォルトセッティングを削除<br>
+* Ubuntuのデフォルトセッティングを削除
+
 `$ sudo update-rc.d -f ondemand remove`
 
 #### 設定
 * 設定ファイルを開く<br>
 `sudo vi /etc/default/tlp`<br>
-<br>
-* Processor and Frequency Scaling<br>
+
+* Processor and Frequency Scaling
  ```
 CPU_SCALING_GOVERNOR_ON_AC=ondemand
 CPU_SCALING_GOVERNOR_ON_BAT=powersave
@@ -250,8 +254,8 @@ GRUB_CMDLINE_LINUX="acpi_osi=Linux"
 ### (10) スワップファイルの追加
 * スワップ状態の確認<br>
 `$ sudo cat /proc/swaps`
-<br>
-* スワップファイル作成<br>
+
+* スワップファイル作成
  ```
 $ sudo mkdir /var/swap/
 $ sudo dd if=/dev/zero of=/var/swap/swap0 bs=2M count=4096
@@ -269,8 +273,8 @@ sudo swapon /var/swap/swap0
 `$ sudo vi /etc/fstab`<br>
 最終行に以下を追加<br>
 `/var/swap/swap0 swap swap defaults 0 0`<br>
-<br>
-参考：<br>
+
+参考：
 [Ubuntu でスワップファイルを追加する方法 - Killed とか (x _ x)ひえー](http://qiita.com/scleen_x_x/items/f3fc492bcbf0f6c2896c)
 
 ### トラブルシューティング
