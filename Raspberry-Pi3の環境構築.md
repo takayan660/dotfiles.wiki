@@ -87,6 +87,12 @@ $ ./build
 以下を打ってエラーが出ずにバージョンが出てきたら成功<br>
 `$ gpio -v`
 
+初期状態ではcitユーザはGPIOの権限がないため制御ができず、root権限を使わないと出来な。
+citユーザにGPIOの権限を渡すには以下の通りにやる。
+```
+$ sudo gpasswd -a cit gpio
+$ sudo reboot
+```
 
 ## 4. 固定IPアドレスの設定（有線）
 jessieから設定方法が変更になった<br>
@@ -98,9 +104,3 @@ static ip_address=192.168.0.81/24
 static routers=192.168.0.1
 static domain_name_servers=192.168.0.1
 ```
-
-
-
-***
-この内容は以下のissuesでやりました<br>
-[Raspberry Pi の環境構築](https://github.com/tAkayan660/Dog_Robot/issues/13)
