@@ -2,15 +2,11 @@
 解答しファイルを開く<br>
 以下を実行<br>
 `$ sudo ./vncinstall`<br>
-<br>
-ショートカットキーに登録すると起動が楽
 
-`/usr/bin/vncviewer`
 
-ついでにChrome
-
-`/opt/google/chrome/google-chrome`
-
-ファイルマネージャ
-
+* ショートカットキーに登録すると起動が楽<br>
+`/usr/bin/vncviewer`<br>
+ついでにChrome<br>
+`/opt/google/chrome/google-chrome`<br>
+ファイルマネージャ<br>
 `nautilus -w`
