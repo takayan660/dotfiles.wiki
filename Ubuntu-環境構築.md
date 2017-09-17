@@ -148,7 +148,7 @@ name server<br>
 [OpenRTP 1.1.2](http://www.openrtm.org/openrtm/node/6037)
 
 ### (6) VNC® Viewer
-* [VNC® Viewer](https://www.realvnc.com/download/vnc/latest/)のVNC for Linux GenericをDL<br>
+* [VNC® Viewer](https://www.realvnc.com/en/connect/download/viewer/linux/)のVNC for Linux GenericをDL<br>
 解答しファイルを開く<br>
 以下を実行<br>
 `$ sudo ./vncinstall`<br>
