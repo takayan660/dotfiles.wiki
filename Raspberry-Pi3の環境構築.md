@@ -101,6 +101,4 @@ jessieから設定方法が変更になった<br>
 ```
 interface eth0
 static ip_address=192.168.0.81/24
-static routers=192.168.0.1
-static domain_name_servers=192.168.0.1
 ```
