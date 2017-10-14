@@ -30,7 +30,7 @@ swapは作らなくても作ってもどちらでもかなわない（いまつ�
 ### [[ vim airline ]]
 ### [[ VNC® Viewer ]]
 ### [[ GNU GLOBAL ]]
-### [[ Ubuntu14.04、OpenGL& GLUTのインストール ]]
+### [[ OpenGL&GLUTのインストール ]]
 ### [[ Choreonoidのライブラリ関連 ]]
 ### [[ nodebrewを使ってnode.jsをインストール ]] :arrow_left: marpのため
 ### [[ ODE install ]]
