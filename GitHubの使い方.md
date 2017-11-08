@@ -1,5 +1,8 @@
 #  GitHubの使い方
 
+こんなの出てた
+[(翻訳)【GitHub公式】Gitコマンドチートシート](https://qiita.com/okamu_/items/d52a6900311ad9073628?utm_source=Qiita%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9&utm_campaign=32a1ae99b3-Qiita_newsletter_285_11_08_2017&utm_medium=email&utm_term=0_e44feaa081-32a1ae99b3-33768097)
+
 ## 1. ソースの clone& push
 
 * Download<br>
