@@ -34,11 +34,12 @@ $ sudo prelink -avmR
 apt-fastを使う
 
 # ネットワーク
+最適化できていないので不安な人は推奨しない
 ## Ubuntu（Linux）カーネル・チューニングでネットワークを高速化
 ```bash
 $ sudo vi /etc/sysctl.conf 
 ```
-上記で開いたファイルに以下の設定を追加
+上記で開いたファイルに以下の設定を追加（サーバー用の設定）
 ```
 sysctl -w net.core.rmem_default=33554432
 sysctl -w net.core.rmem_max=33554432
