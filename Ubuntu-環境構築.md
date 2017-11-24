@@ -34,6 +34,7 @@ swapは作らなくても作ってもどちらでもかなわない（いまつ�
 ### [[ Choreonoidのライブラリ関連 ]]
 ### [[ nodebrewを使ってnode.jsをインストール ]] :arrow_left: marpのため
 ### [[ ODE install ]]
+### [[ ROS kinetic install ]]
 [[ 未使用まとめ ]]
 <br>
 
