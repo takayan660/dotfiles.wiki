@@ -1,0 +1,1 @@
+[Ubuntuにibus-mozcをインストール（「片仮名→英語」変換対応、ついでにバグも修正）](https://qiita.com/karelie/items/a192bb060abac3737d4a)
