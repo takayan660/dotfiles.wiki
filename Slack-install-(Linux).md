@@ -20,6 +20,6 @@ document.addEventListener('DOMContentLoaded', function() {
 ```
 Slackを再起動したら適応される．
 
------
+***
 ### 参考
 [5分でデスクトップ版のSlackにDark Themeを適用する](https://qiita.com/kazuki1213/items/bfc85bc847caa1617c18)
