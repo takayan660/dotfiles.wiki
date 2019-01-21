@@ -1,0 +1,1 @@
+[UbuntuServer 16.04 LTSでJupyter Notebookを使った機械学習環境を手っ取り早く作る手順 with anaconda](https://qiita.com/mix_dvd/items/29dfb8d47a596b4df36d)
