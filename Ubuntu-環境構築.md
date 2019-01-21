@@ -16,9 +16,11 @@ Updateはしますか？やInstallしますか？のところ（2つ）にチェ
 予め開けておいたパーテンションを選択し＋ボタンを押し、入力するところに/を入力  
 swapは作らなくても作ってもどちらでもかなわない（すぐにつくらなくても、後々作れる)  
 そのまま選択していくと、installは終わり  
-再起動したあとは  
-`$ sudo apt-get update`<br>
-`$ sudo apt-get dist-upgrade`
+再起動したあとは 
+``` 
+$ sudo apt update
+$ sudo apt dist-upgrade
+```
 
 ## 環境構築
 ### [[ ThinkPad X1 Carbon (2018) ]]
