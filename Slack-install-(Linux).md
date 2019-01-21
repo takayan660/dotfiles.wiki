@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', function() {
  });
 });
 ```
-Slackを再起動したら適応される．
+Slackを再起動したら適用される．
 
 ***
 ### 参考
