@@ -3,6 +3,9 @@
 [Linux 版 Slack](https://slack.com/intl/ja-jp/downloads/linux)
 
 # 2. Dark theme
+2019/11/8追記
+最近この方法でできなくなった
+
 以下を開く
 ```
 $ sudo vi /usr/lib/slack/resources/app.asar.unpacked/src/static/ssb-interop.js
